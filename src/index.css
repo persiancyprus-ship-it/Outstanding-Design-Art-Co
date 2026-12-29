@@ -1,0 +1,353 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #090a0d;
+  --color-charcoal: #121418;
+  --color-charcoal-soft: #181b21;
+  --color-ivory: #f5f2eb;
+  --color-ivory-muted: #ebe6db;
+  --color-gold: #d4af37;
+  --color-gold-light: #e8cc7d;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-arabic: "Cairo", "Tajawal", system-ui, sans-serif;
+  --font-persian: "Vazirmatn", "Cairo", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #090a0d;
+    color: #f5f2eb;
+    font-family: var(--font-sans);
+  }
+
+  html[lang="ar"] {
+    font-family: var(--font-arabic);
+    line-height: 1.65;
+  }
+
+  html[lang="fa"] {
+    font-family: var(--font-persian);
+    line-height: 1.7;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+html[lang="ar"] .font-editorial {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+
+html[lang="fa"] .font-editorial {
+  font-family: var(--font-persian);
+  letter-spacing: 0;
+  line-height: 1.38;
+}
+
+/* Understated architectural dot-grid background for dark sections */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(232, 204, 125, 0.16) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.bg-dot-grid-subtle {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Hairline architectural graph grid for editorial ivory & dark sections */
+.bg-arch-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.bg-light-grid {
+  background-image: radial-gradient(rgba(9, 10, 13, 0.065) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+/* Vertical scroll cue subtle travel */
+@keyframes scroll-line-travel {
+  0% {
+    transform: translate3d(0, -100%, 0);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(0, 140%, 0);
+    opacity: 0;
+  }
+}
+
+.animate-scroll-line {
+  animation: scroll-line-travel 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Subtle horizontal architectural marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 34s linear infinite;
+}
+
+/* GPU-composited scroll reveal */
+.reveal-hidden {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Cursor-tracking ambient champagne spotlight glow */
+.ambient-spotlight {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ambient-spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  background: radial-gradient(
+    440px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    rgba(212, 175, 55, 0.18),
+    transparent 65%
+  );
+  z-index: 1;
+}
+
+.ambient-spotlight:hover {
+  transform: translate3d(0, -4px, 0);
+  box-shadow: 0 22px 54px -20px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(212, 175, 55, 0.34);
+}
+
+.ambient-spotlight:hover::before {
+  opacity: 1;
+}
+
+/* Silky luxury architectural card lift + subtle sheen sweep */
+.lux-card {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lux-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(228, 199, 124, 0.08) 48%,
+    rgba(255, 255, 255, 0.06) 52%,
+    transparent 80%
+  );
+  transform: translate3d(-110%, 0, 0);
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 2;
+}
+
+.lux-card:hover {
+  transform: translate3d(0, -5px, 0);
+  box-shadow: 0 24px 60px -22px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(200, 162, 74, 0.35);
+}
+
+.lux-card:hover::after {
+  transform: translate3d(110%, 0, 0);
+}
+
+/* Light-surface variant shadow */
+.lux-card-light:hover {
+  box-shadow: 0 24px 55px -24px rgba(11, 13, 16, 0.2), 0 0 0 1px rgba(200, 162, 74, 0.45);
+}
+
+/* Silky gold button shimmer */
+.lux-btn-gold {
+  position: relative;
+  overflow: hidden;
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lux-btn-gold::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.35) 50%,
+    transparent 80%
+  );
+  transform: translate3d(-120%, 0, 0);
+  transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lux-btn-gold:hover {
+  transform: translate3d(0, -2px, 0);
+  box-shadow: 0 12px 30px -10px rgba(200, 162, 74, 0.45);
+}
+
+.lux-btn-gold:hover::before {
+  transform: translate3d(120%, 0, 0);
+}
+
+/* Refined outline button hover */
+.lux-btn-outline {
+  transition:
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lux-btn-outline:hover {
+  transform: translate3d(0, -2px, 0);
+  box-shadow: 0 10px 26px -12px rgba(200, 162, 74, 0.35);
+}
+
+/* Floating brand icon silky hover */
+.lux-fab {
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lux-fab:hover {
+  transform: translate3d(0, -4px, 0) scale(1.07);
+}
+
+@keyframes hero-pan {
+  0% {
+    transform: scale(1.03) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.08) translate3d(0, -1%, 0);
+  }
+}
+
+.animate-hero-slow {
+  animation: hero-pan 22s ease-in-out infinite alternate;
+}
+
+@keyframes hero-light-sweep {
+  0% {
+    transform: translate3d(-120%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  34% {
+    transform: translate3d(220%, 0, 0) skewX(-18deg);
+    opacity: 0.9;
+  }
+  42%,
+  100% {
+    transform: translate3d(220%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+.hero-light-sweep {
+  position: absolute;
+  inset: -20% 0;
+  width: 44%;
+  pointer-events: none;
+  z-index: 4;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(228, 199, 124, 0.04) 24%,
+    rgba(255, 246, 224, 0.16) 50%,
+    rgba(228, 199, 124, 0.06) 72%,
+    transparent 100%
+  );
+  filter: blur(8px);
+  will-change: transform, opacity;
+  animation: hero-light-sweep 7.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-hidden,
+  .reveal-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .lux-card,
+  .lux-card::after,
+  .lux-btn-gold,
+  .lux-btn-gold::before,
+  .lux-btn-outline,
+  .lux-fab,
+  .ambient-spotlight {
+    transition: none;
+    transform: none;
+  }
+
+  .animate-hero-slow,
+  .hero-light-sweep {
+    animation: none;
+    opacity: 0;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+

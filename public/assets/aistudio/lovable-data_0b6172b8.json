@@ -1,0 +1,600 @@
+﻿[
+    {
+        "id":  2583,
+        "lang":  "en",
+        "title":  "Closet Project – Al Khoud, Muscat",
+        "slug":  "closet-project-al-khoud-muscat",
+        "category":  "Closet",
+        "location":  "Al Khoud, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_69245a4752663",
+        "cover":  "/uploads/2025/11/cover-project1.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-16-04.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-16-13.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-16-17.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-16-36.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-16-45.webp"
+                    ]
+    },
+    {
+        "id":  2591,
+        "lang":  "en",
+        "title":  "Tv Stand project - Al Khoud 6, Muscat",
+        "slug":  "tv-stand-project-al-khoud-6-muscat",
+        "category":  "Tv Stand",
+        "location":  "Al Khoud 6, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692459eabb6d9",
+        "cover":  "/uploads/2025/11/cover-project2.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-18-11.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-17-37.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-18-38.webp"
+                    ]
+    },
+    {
+        "id":  2596,
+        "lang":  "en",
+        "title":  "Closet Project – Bawshar, Muscat",
+        "slug":  "closet-project-bawshar-muscat",
+        "category":  "Closet",
+        "location":  "Bawshar, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924595fa5a51",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Bawshar-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-00-09.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-01-24.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-01-32.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-01-36-1.webp"
+                    ]
+    },
+    {
+        "id":  2602,
+        "lang":  "en",
+        "title":  "Closet Project – Falaj Ash-Sham, Muscat",
+        "slug":  "closet-project-falaj-ash-sham-muscat",
+        "category":  "Closet",
+        "location":  "Falaj Ash-Sham, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692459068858b",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Falaj-Ash-Sham-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-00-34.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-00-43.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-00-47.webp"
+                    ]
+    },
+    {
+        "id":  2610,
+        "lang":  "en",
+        "title":  "TV Stand Project – Jabal Al Sifah, Muscat",
+        "slug":  "tv-stand-project-jabal-al-sifah-muscat",
+        "category":  "Tv Stand",
+        "location":  "Jabal Al Sifah, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924588a351a6",
+        "cover":  "/uploads/2025/11/TV-Stand-Project-–-Jabal-Al-Sifah-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-02-15.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-06-31.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-02-04.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-02-00.webp"
+                    ]
+    },
+    {
+        "id":  2620,
+        "lang":  "en",
+        "title":  "Closet Project – Al Ansab, Muscat",
+        "slug":  "closet-project-al-ansab-muscat",
+        "category":  "Closet",
+        "location":  "Al Ansab, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692457d54ecd4",
+        "cover":  "/uploads/2025/11/Modern-Closet-Project-–-Al-Ansab-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-02-52.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-03-00.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-03-04.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-03-50.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-03-08.webp"
+                    ]
+    },
+    {
+        "id":  2628,
+        "lang":  "en",
+        "title":  "Entrance Wall Decoration - Bawshar Heights, Muscat",
+        "slug":  "entrance-wall-decoration-bawshar-heights-muscat",
+        "category":  "Entrance Wall Decoration",
+        "location":  "Bawshar Heights, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692457535f365",
+        "cover":  "/uploads/2025/11/Entrance-Wall-Decoration-–-Bawshar-Heights-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-04-37.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-04-50.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-17-00.webp"
+                    ]
+    },
+    {
+        "id":  2638,
+        "lang":  "en",
+        "title":  "Closet Project - Bawshar Heights, Muscat",
+        "slug":  "closet-project-bawshar-heights-muscat",
+        "category":  "Closet",
+        "location":  "Bawshar Heights, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692456837faeb",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Bawshar-Heights-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-07-02.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-07-41.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-07-08.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-06-49.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-06-38.webp"
+                    ]
+    },
+    {
+        "id":  2648,
+        "lang":  "en",
+        "title":  "Closet Project - Bawshar Heights, Muscat",
+        "slug":  "closet-project-bawshar-heights-muscat-2",
+        "category":  "Closet",
+        "location":  "Bawshar Heights, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692455e99d79b",
+        "cover":  "/uploads/2025/11/Closet-Project2-–-Bawshar-Heights-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-07-56.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-02.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-08.webp"
+                    ]
+    },
+    {
+        "id":  2653,
+        "lang":  "en",
+        "title":  "Boys Room Decoration – Bawshar Heights, Muscat",
+        "slug":  "boys-room-decoration-bawshar-heights-muscat",
+        "category":  "Boys Room Decoration",
+        "location":  "Bawshar Heights, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924559c092c7",
+        "cover":  "/uploads/2025/11/Boys-Room-Decoration-–-Bawshar-Heights-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-09-17.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-42.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-22.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-15.webp"
+                    ]
+    },
+    {
+        "id":  2659,
+        "lang":  "en",
+        "title":  "Closet Project - Qurum, Muscat",
+        "slug":  "closet-project-qurum-muscat",
+        "category":  "Closet",
+        "location":  "Qurum, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_69245554ea882",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Qurum-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-09-25.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-09-48.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-09-53.webp"
+                    ]
+    },
+    {
+        "id":  2664,
+        "lang":  "en",
+        "title":  "Coffee Bar Project - Seeb, Muscat",
+        "slug":  "coffee-bar-project-seeb-muscat",
+        "category":  "Coffee Bar",
+        "location":  "Seeb, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692455025640c",
+        "cover":  "/uploads/2025/11/Coffee-Bar-Project-–-Seeb-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/WhatsApp-Image-2025-11-19-at-01.12.49.jpeg",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-44.webp"
+                    ]
+    },
+    {
+        "id":  2669,
+        "lang":  "en",
+        "title":  "Kitchen Cabinets Project - Seeb, Muscat",
+        "slug":  "kitchen-cabinets-project-seeb-muscat",
+        "category":  "Kitchen Cabinets",
+        "location":  "Seeb, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692454b086ae5",
+        "cover":  "/uploads/2025/11/Kitchen-Cabinets-Project-–-Seeb-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-11-05.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-29-1.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-39-1.webp"
+                    ]
+    },
+    {
+        "id":  2674,
+        "lang":  "en",
+        "title":  "Girls Room Decoration – Al Hail North, Muscat",
+        "slug":  "girls-room-decoration-al-hail-north-muscat",
+        "category":  "Girls Room Decoration",
+        "location":  "Al Hail North, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_69245466476e0",
+        "cover":  "/uploads/2025/11/Girls-Room-Decoration-–-Al-Hail-North-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-12-59.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-56.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-49.webp"
+                    ]
+    },
+    {
+        "id":  2679,
+        "lang":  "en",
+        "title":  "Closet Project - Muscat Hills, Muscat",
+        "slug":  "closet-project-muscat-hills-muscat",
+        "category":  "Closet",
+        "location":  "Muscat Hills, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692454016b210",
+        "cover":  "/uploads/2025/11/Closet-Project-Muscat-Hills-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-13-38.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-13-41.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-13-53.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-13-17.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-13-13.webp"
+                    ]
+    },
+    {
+        "id":  2686,
+        "lang":  "en",
+        "title":  "Closet Project – Azaiba, Muscat",
+        "slug":  "closet-project-azaiba-muscat",
+        "category":  "Closet",
+        "location":  "Azaiba, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924537be0afb",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Azaiba-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-14-21.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-14-18.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-14-12.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-14-06.webp"
+                    ]
+    },
+    {
+        "id":  2693,
+        "lang":  "en",
+        "title":  "Dressing Room Project – Azaiba, Muscat",
+        "slug":  "dressing-room-project-azaiba-muscat",
+        "category":  "Dressing Room",
+        "location":  "Azaiba, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924530ae014b",
+        "cover":  "/uploads/2025/11/Dressing-Room-Project-–-Azaiba-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-14-52-1.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-14-46.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-15-36.webp"
+                    ]
+    },
+    {
+        "id":  2698,
+        "lang":  "en",
+        "title":  "Entrance Wall Decoration – Al Ansab, Muscat",
+        "slug":  "entrance-wall-decoration-al-ansab-muscat",
+        "category":  "Entrance Wall Decoration",
+        "location":  "Al Ansab, Muscat, Oman",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692450fd99293",
+        "cover":  "/uploads/2025/11/Entrance-Wall-Decoration-–-Al-Ansab-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-17-08-1.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-15-17.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-28-37-2.webp"
+                    ]
+    },
+    {
+        "id":  3169,
+        "lang":  "ar",
+        "title":  "ديكور جدار المدخل – الأنصب، مسقط",
+        "slug":  "ديكور-جدار-المدخل-الأنصب،-مسقط",
+        "category":  "ديكور جدار المدخل",
+        "location":  "الأنصب، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692450fd99293",
+        "cover":  "/uploads/2025/11/Entrance-Wall-Decoration-–-Al-Ansab-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-17-08-1.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-15-17.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-28-37-2.webp"
+                    ]
+    },
+    {
+        "id":  3171,
+        "lang":  "ar",
+        "title":  "مشروع غرفة الملابس – العذيبة، مسقط",
+        "slug":  "مشروع-غرفة-الملابس-العذيبة،-مسقط",
+        "category":  "غرفة الملابس",
+        "location":  "العذيبة، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924530ae014b",
+        "cover":  "/uploads/2025/11/Dressing-Room-Project-–-Azaiba-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-14-52-1.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-14-46.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-15-36.webp"
+                    ]
+    },
+    {
+        "id":  3172,
+        "lang":  "ar",
+        "title":  "مشروع الخزانة (الكُلوزِت) – العذيبة، مسقط",
+        "slug":  "مشروع-الخزانة-الكُلوزِت-العذيبة،-م",
+        "category":  "الخزانة (الكُلوزِت)",
+        "location":  "العذيبة، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924537be0afb",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Azaiba-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-14-21.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-14-18.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-14-12.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-14-06.webp"
+                    ]
+    },
+    {
+        "id":  3173,
+        "lang":  "ar",
+        "title":  "مشروع الخزانة (الكُلوزِت) – مسقط هيلز، مسقط",
+        "slug":  "مشروع-الخزانة-الكُلوزِت-مسقط-هيلز،",
+        "category":  "الخزانة (الكُلوزِت)",
+        "location":  "مسقط هيلز، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692454016b210",
+        "cover":  "/uploads/2025/11/Closet-Project-Muscat-Hills-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-13-38.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-13-41.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-13-53.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-13-17.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-13-13.webp"
+                    ]
+    },
+    {
+        "id":  3174,
+        "lang":  "ar",
+        "title":  "ديكور غرفة البنات – الحيل الشمالية، مسقط",
+        "slug":  "ديكور-غرفة-البنات-الحيل-الشمالية،-م",
+        "category":  "ديكور غرف البنات",
+        "location":  "الحيل الشمالية، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_69245466476e0",
+        "cover":  "/uploads/2025/11/Girls-Room-Decoration-–-Al-Hail-North-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-12-59.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-56.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-49.webp"
+                    ]
+    },
+    {
+        "id":  3175,
+        "lang":  "ar",
+        "title":  "مشروع خزائن المطبخ – السيب، مسقط",
+        "slug":  "مشروع-خزائن-المطبخ-السيب،-مسقط",
+        "category":  "خزائن المطبخ",
+        "location":  "السيب، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692454b086ae5",
+        "cover":  "/uploads/2025/11/Kitchen-Cabinets-Project-–-Seeb-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-11-05.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-29-1.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-39-1.webp"
+                    ]
+    },
+    {
+        "id":  3176,
+        "lang":  "ar",
+        "title":  "مشروع ركن القهوة – السيب، مسقط",
+        "slug":  "مشروع-ركن-القهوة-السيب،-مسقط",
+        "category":  "ركن القهوة",
+        "location":  "السيب، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692455025640c",
+        "cover":  "/uploads/2025/11/Coffee-Bar-Project-–-Seeb-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/WhatsApp-Image-2025-11-19-at-01.12.49.jpeg",
+                        "/uploads/2025/11/photo_2025-11-13_20-11-44.webp"
+                    ]
+    },
+    {
+        "id":  3178,
+        "lang":  "ar",
+        "title":  "مشروع الخزانة (الكُلوزِت) – القرم، مسقط",
+        "slug":  "مشروع-الخزانة-الكُلوزِت-القرم،-مسق",
+        "category":  "الخزانة (الكُلوزِت)",
+        "location":  "القرم، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_69245554ea882",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Qurum-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-09-25.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-09-48.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-09-53.webp"
+                    ]
+    },
+    {
+        "id":  3179,
+        "lang":  "ar",
+        "title":  "ديكور غرفة الأولاد – مرتفعات بوشر، مسقط",
+        "slug":  "ديكور-غرفة-الأولاد-مرتفعات-بوشر،-مس",
+        "category":  "ديكور غرف الأولاد",
+        "location":  "مرتفعات بوشر، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924559c092c7",
+        "cover":  "/uploads/2025/11/Boys-Room-Decoration-–-Bawshar-Heights-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-09-17.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-42.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-22.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-15.webp"
+                    ]
+    },
+    {
+        "id":  3180,
+        "lang":  "ar",
+        "title":  "مشروع الخزانة (الكُلوزِت) – مرتفعات بوشر، مسقط",
+        "slug":  "مشروع-الخزانة-الكُلوزِت-مرتفعات-بو",
+        "category":  "الخزانة (الكُلوزِت)",
+        "location":  "مرتفعات بوشر، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692455e99d79b",
+        "cover":  "/uploads/2025/11/Closet-Project2-–-Bawshar-Heights-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-07-56.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-02.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-08-08.webp"
+                    ]
+    },
+    {
+        "id":  3181,
+        "lang":  "ar",
+        "title":  "مشروع الخزانة (الكُلوزِت) – مرتفعات بوشر، مسقط",
+        "slug":  "مشروع-الخزانة-الكُلوزِت-مرتفعات-بو-2",
+        "category":  "الخزانة (الكُلوزِت)",
+        "location":  "مرتفعات بوشر، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692456837faeb",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Bawshar-Heights-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-07-02.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-07-41.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-07-08.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-06-49.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-06-38.webp"
+                    ]
+    },
+    {
+        "id":  3182,
+        "lang":  "ar",
+        "title":  "ديكور جدار المدخل – مرتفعات بوشر، مسقط",
+        "slug":  "ديكور-جدار-المدخل-مرتفعات-بوشر،-مسق",
+        "category":  "ديكور جدار المدخل",
+        "location":  "مرتفعات بوشر، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692457535f365",
+        "cover":  "/uploads/2025/11/Entrance-Wall-Decoration-–-Bawshar-Heights-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-04-37.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-04-50.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-17-00.webp"
+                    ]
+    },
+    {
+        "id":  3183,
+        "lang":  "ar",
+        "title":  "مشروع الخزانة (الكُلوزِت) – الأنصب، مسقط",
+        "slug":  "مشروع-الخزانة-الكُلوزِت-الأنصب،-مس",
+        "category":  "الخزانة (الكُلوزِت)",
+        "location":  "الأنصب، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692457d54ecd4",
+        "cover":  "/uploads/2025/11/Modern-Closet-Project-–-Al-Ansab-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-02-52.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-03-00.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-03-04.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-03-50.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-03-08.webp"
+                    ]
+    },
+    {
+        "id":  3184,
+        "lang":  "ar",
+        "title":  "مشروع وحدة التلفاز – جبل السيفة، مسقط",
+        "slug":  "مشروع-وحدة-التلفاز-جبل-السيفة،-مسقط",
+        "category":  "وحدة التلفاز",
+        "location":  "جبل السيفة، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924588a351a6",
+        "cover":  "/uploads/2025/11/TV-Stand-Project-–-Jabal-Al-Sifah-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-02-15.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-06-31.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-02-04.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-02-00.webp"
+                    ]
+    },
+    {
+        "id":  3185,
+        "lang":  "ar",
+        "title":  "مشروع الخزانة (الكُلوزِت) – فلج الشام، مسقط",
+        "slug":  "مشروع-الخزانة-الكُلوزِت-فلج-الشام،",
+        "category":  "الخزانة (الكُلوزِت)",
+        "location":  "فلج الشام، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692459068858b",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Falaj-Ash-Sham-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-00-34.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-00-43.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-00-47.webp"
+                    ]
+    },
+    {
+        "id":  3186,
+        "lang":  "ar",
+        "title":  "مشروع الخزانة (الكُلوزِت) – بوشر، مسقط",
+        "slug":  "مشروع-الخزانة-الكُلوزِت-بوشر،-مسقط",
+        "category":  "الخزانة (الكُلوزِت)",
+        "location":  "بوشر، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_6924595fa5a51",
+        "cover":  "/uploads/2025/11/Closet-Project-–-Bawshar-Muscat.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-00-09.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-01-24.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-01-32.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-01-36-1.webp"
+                    ]
+    },
+    {
+        "id":  3187,
+        "lang":  "ar",
+        "title":  "مشروع وحدة التلفاز – الخوض ٦، مسقط",
+        "slug":  "مشروع-وحدة-التلفاز-الخوض-٦،-مسقط",
+        "category":  "وحدة التلفاز",
+        "location":  "الخوض ٦، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_692459eabb6d9",
+        "cover":  "/uploads/2025/11/cover-project2.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-18-11.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-17-37.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-18-38.webp"
+                    ]
+    },
+    {
+        "id":  3188,
+        "lang":  "ar",
+        "title":  "مشروع الخزانة (الكُلوزِت) – الخوض، مسقط",
+        "slug":  "مشروع-الخزانة-الكُلوزِت-الخوض،-مسق",
+        "category":  "الخزانة (الكُلوزِت)",
+        "location":  "الخوض، مسقط، عُمان",
+        "date":  "November 20, 2025",
+        "translationGroup":  "pll_69245a4752663",
+        "cover":  "/uploads/2025/11/cover-project1.webp",
+        "gallery":  [
+                        "/uploads/2025/11/photo_2025-11-13_20-16-04.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-16-13.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-16-17.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-16-36.webp",
+                        "/uploads/2025/11/photo_2025-11-13_20-16-45.webp"
+                    ]
+    }
+]
